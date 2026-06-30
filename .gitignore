@@ -1,0 +1,29 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / Editor folders
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Credentials / Secrets
+*.json
+# Specifically ignoring the Google Service Account key
+industrial-pad-*.json
+
+# Data / Generated files
+table_output.csv
+graph.jpg
+*.log
